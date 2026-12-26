@@ -2,17 +2,17 @@
 
 <!-- quote:start -->
 
-> *私は平等といった。同一といったのではない。*
+> *I must say that "Give Peace a Chance" has always seemed to me to be sensible advice.*
 >
-> — ヴィクトル・ユゴー
+> — Pierre Trudeau
 
 <!-- quote:end -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./dashboard/activity-dark.svg"><img src="./dashboard/activity-light.svg" width="416" alt="直近 7 日間のコミットは 1,935 件、PR は 193 件"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./dashboard/weather-dark.svg"><img src="./dashboard/weather-light.svg" width="416" alt="大阪の気温は 3.9℃、今日の天気はくもり時々雪か雨"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./dashboard/activity-dark.svg"><img src="./dashboard/activity-light.svg" width="416" alt="直近 7 日間のコミットは 2,035 件、PR は 208 件"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./dashboard/weather-dark.svg"><img src="./dashboard/weather-light.svg" width="416" alt="大阪の気温は 3.7℃、今日の天気はくもり時々雪か雨"></picture>
 
 <table>
 <tr><td>nonz250 の HP</td><td><a href="https://nozomi.bike">https://nozomi.bike</a></td></tr>
 <tr><td>頑張ってるサービス</td><td><a href="https://envas.jp">https://envas.jp</a></td></tr>
 </table>
 
-<sub>2026-12-26 18:01 更新 ・ 件数は private リポジトリを含む ・ 天気は<a href="https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=270000">気象庁ホームページ</a>のデータを加工して作成</sub>
+<sub>2026-12-26 21:01 更新 ・ 件数は private リポジトリを含む ・ 天気は<a href="https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=270000">気象庁ホームページ</a>のデータを加工して作成</sub>
