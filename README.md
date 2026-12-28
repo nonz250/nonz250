@@ -8,7 +8,7 @@
 
 <!-- quote:end -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./dashboard/activity-dark.svg"><img src="./dashboard/activity-light.svg" width="416" alt="直近 7 日間のコミットは 1,701 件、PR は 220 件"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./dashboard/weather-dark.svg"><img src="./dashboard/weather-light.svg" width="416" alt="大阪の気温は 8.5℃、今日の天気はくもり"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./dashboard/activity-dark.svg"><img src="./dashboard/activity-light.svg" width="416" alt="直近 7 日間のコミットは 1,817 件、PR は 234 件"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./dashboard/weather-dark.svg"><img src="./dashboard/weather-light.svg" width="416" alt="大阪の気温は 8.5℃、今日の天気はくもり"></picture>
 
 <table>
 <tr><td>nonz250 の HP</td><td><a href="https://nozomi.bike">https://nozomi.bike</a></td></tr>
